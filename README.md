@@ -37,22 +37,22 @@ Total: **7,756** lines of code across **18** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 203 · **Forks**: 6 · **Open issues**: 17 · **Contributors**: 5
+- **Stars**: 204 · **Forks**: 6 · **Open issues**: 17 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 82 · **Open PRs**: 0 · **Closed issues**: 10 · **Open issues**: 7 · **Commits**: 325
+- **Releases**: 21 · **Merged PRs**: 82 · **Open PRs**: 1 · **Closed issues**: 10 · **Open issues**: 7 · **Commits**: 325
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 7 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-10 | 1 | 13 | 0 | 0 | 1 | 15 |
-| 90d | 2026-09-10 | 1 | 17 | 0 | 0 | 1 | 20 |
-| last180d | 2026-06-12 | 2 | 42 | 0 | 0 | 1 | 46 |
-| 360d | 2025-12-14 | 21 | 82 | 0 | 10 | 7 | 253 |
-| last720d | 2024-12-19 | 21 | 82 | 0 | 10 | 7 | 325 |
+| 30d | 2026-11-10 | 1 | 6 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-11 | 1 | 13 | 1 | 0 | 1 | 15 |
+| 90d | 2026-09-11 | 1 | 17 | 1 | 0 | 1 | 20 |
+| last180d | 2026-06-13 | 2 | 42 | 1 | 0 | 1 | 46 |
+| 360d | 2025-12-15 | 21 | 82 | 1 | 10 | 7 | 253 |
+| last720d | 2024-12-20 | 21 | 82 | 1 | 10 | 7 | 325 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for steamfetch lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:20:49Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:14:11Z._
