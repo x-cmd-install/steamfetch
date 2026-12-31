@@ -41,18 +41,18 @@ Total: **7,756** lines of code across **18** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 86 · **Open PRs**: 0 · **Closed issues**: 10 · **Open issues**: 7 · **Commits**: 334
+- **Releases**: 21 · **Merged PRs**: 86 · **Open PRs**: 1 · **Closed issues**: 10 · **Open issues**: 7 · **Commits**: 334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-31 | 1 | 13 | 0 | 0 | 0 | 15 |
-| 90d | 2026-10-01 | 1 | 18 | 0 | 0 | 1 | 21 |
-| last180d | 2026-07-03 | 2 | 42 | 0 | 0 | 1 | 46 |
-| 360d | 2026-01-04 | 21 | 86 | 0 | 10 | 7 | 257 |
-| last720d | 2025-01-09 | 21 | 86 | 0 | 10 | 7 | 334 |
+| 30d | 2026-12-01 | 0 | 4 | 1 | 0 | 0 | 4 |
+| last60d | 2026-11-01 | 1 | 13 | 1 | 0 | 0 | 15 |
+| 90d | 2026-10-02 | 1 | 18 | 1 | 0 | 1 | 21 |
+| last180d | 2026-07-04 | 2 | 42 | 1 | 0 | 1 | 46 |
+| 360d | 2026-01-05 | 21 | 86 | 1 | 10 | 7 | 257 |
+| last720d | 2025-01-10 | 21 | 86 | 1 | 10 | 7 | 334 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for steamfetch lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:13:48Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:17:07Z._
